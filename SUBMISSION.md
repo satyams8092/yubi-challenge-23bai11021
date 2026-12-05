@@ -3,7 +3,7 @@
 **Candidate Name:** Satyam Shah
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI11021
 **GitHub Repository Link:** https://github.com/satyams8092/yubi-challenge-23bai11021
-**Target Commit Hash:** `<CODE_COMMIT_SHA>` (code commit; the frozen SHA sent to the coordinator differs only by this file)
+**Target Commit Hash:** `e00351b8b5a20a8f1c890fbad8d5b6ba9f97e876` (code commit; the frozen SHA sent to the coordinator differs only by this file)
 
 ## 1. Problem Definition
 Quote two-sided liquidity continuously and earn the spread from uninformed flow, without being systematically picked off by informed (toxic) flow, while keeping inventory and drawdown bounded.
