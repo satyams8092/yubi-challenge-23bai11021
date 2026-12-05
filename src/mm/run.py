@@ -1,3 +1,4 @@
+from . import bench
 from .agent import ASAgent, NaiveAgent
 from .metrics import markouts, summary, volumes
 from .sim import SimConfig, Simulator
@@ -16,6 +17,7 @@ def main() -> None:
     cfg = SimConfig(seed=7)
     show("Naive baseline", Simulator(cfg).run(NaiveAgent()))
     show("Avellaneda-Stoikov + toxicity defense", Simulator(cfg).run(ASAgent()))
+    bench.main()
 
 
 if __name__ == "__main__":
